@@ -1,0 +1,84 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #143627; 
+  color: #fffdf5;     
+  font-family: Georgia, serif;
+  text-align: center;
+  margin: 0;
+  padding: 24px;
+  line-height: 1.5;
+}
+
+h1 {
+  color: #f8d568;     
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+#count {
+  color: #a8d5ba;     
+  font-weight: bold;
+  font-size: 18px;
+}
+
+#hint {
+  color: #f8d568;
+  font-style: italic;
+}
+
+#tree {
+  position: relative;
+  width: fit-content;
+  margin: 16px auto;
+}
+
+#treeImage {
+  display: block;
+  width: 300px;
+  max-width: 80vw;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+#tree.placing {
+  outline: 3px dashed #f8d568;
+  border-radius: 12px;
+}
+
+button {
+  background: #b8292f; 
+  color: #fffdf5;
+  border: 2px solid #f8d568;
+  border-radius: 20px; 
+  padding: 12px 22px;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 6px;
+}
+
+.outline {
+  background: transparent;
+  color: inherit;
+  border: 2px solid currentColor;
+}
+
+.gift {
+  position: absolute;
+  width: 10%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.gift:hover {
+  transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+  pointer-events: none;
+}
