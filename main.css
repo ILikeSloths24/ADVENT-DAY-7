@@ -121,13 +121,12 @@ button {
   image-rendering: pixelated; 
 }
 
-/* Festive Holiday Gift-Tag Pop-up */
 dialog, .modal, #giftModal {
-  background: #fffdf5;           /* Warm parchment cream */
-  color: #143627;                /* Deep pine green text */
-  border: 4px solid #b8292f;     /* Cranberry red frame */
-  outline: 3px dashed #f8d568;   /* Gold stitched border outside */
-  outline-offset: -10px;         /* Pulls dashed stitch inside the card */
+  background: #fffdf5;        
+  color: #143627;             
+  border: 4px solid #b8292f; 
+  outline: 3px dashed #f8d568;  
+  outline-offset: -10px;      
   border-radius: 18px;
   padding: 28px 24px;
   width: 90%;
@@ -136,13 +135,11 @@ dialog, .modal, #giftModal {
   font-family: Georgia, serif;
 }
 
-/* Darkens the background tree when the pop-up opens */
 dialog::backdrop {
   background: rgba(10, 25, 18, 0.75);
   backdrop-filter: blur(3px);
 }
 
-/* Style the "From:" name box and message box */
 input[type="text"], textarea {
   width: 100%;
   background: #ffffff;
@@ -156,7 +153,6 @@ input[type="text"], textarea {
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Golden glow when someone clicks inside to type */
 input[type="text"]:focus, textarea:focus {
   outline: none;
   border-color: #b8292f;
